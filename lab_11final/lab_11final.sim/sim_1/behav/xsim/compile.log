@@ -1,0 +1,32 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/ALUControl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/AddressDecoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AddressDecoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/DataMemory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DataMemory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/LedPeripheral.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LedPeripheral
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/MainControl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MainControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/ProgramCounter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ProgramCounter
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/RegisterFile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RegisterFile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/SwitchPeripheral.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SwitchPeripheral
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/TopLevelProcessor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TopLevelProcessor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/branchAdder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branchAdder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/immGen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module immGen
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/instructionMemory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module instructionMemory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/rtl/pcAdder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pcAdder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Noman Traders/Downloads/lab11/tb/TopLevelProcessor_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TopLevelProcessor_tb

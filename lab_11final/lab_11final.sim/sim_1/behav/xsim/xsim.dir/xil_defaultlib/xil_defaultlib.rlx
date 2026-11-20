@@ -1,0 +1,21 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/Noman Traders/Downloads/lab11/rtl/ALU.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/ALUControl.v,,ALU,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/ALUControl.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/AddressDecoder.v,,ALUControl,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/AddressDecoder.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/DataMemory.v,,AddressDecoder,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/DataMemory.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/LedPeripheral.v,,DataMemory,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/LedPeripheral.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/MainControl.v,,LedPeripheral,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/MainControl.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/ProgramCounter.v,,MainControl,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/ProgramCounter.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/RegisterFile.v,,ProgramCounter,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/RegisterFile.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/SwitchPeripheral.v,,RegisterFile,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/SwitchPeripheral.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/TopLevelProcessor.v,,SwitchPeripheral,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/TopLevelProcessor.v,1794566057,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/branchAdder.v,,TopLevelProcessor,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/branchAdder.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/immGen.v,,branchAdder,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/immGen.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/instructionMemory.v,,immGen,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/instructionMemory.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v,,instructionMemory,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/rtl/pcAdder.v,,mux2,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/rtl/pcAdder.v,1794470151,verilog,,C:/Users/Noman Traders/Downloads/lab11/tb/TopLevelProcessor_tb.v,,pcAdder,,,,,,,,
+C:/Users/Noman Traders/Downloads/lab11/tb/TopLevelProcessor_tb.v,1794470198,verilog,,,,TopLevelProcessor_tb,,,,,,,,
+D:/Downloads2/lab_11final/lab_11final.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,

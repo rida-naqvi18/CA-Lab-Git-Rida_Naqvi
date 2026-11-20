@@ -1,0 +1,24 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/ALU.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/ALUControl.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/AddressDecoder.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/DataMemory.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/LedPeripheral.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/MainControl.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/ProgramCounter.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/RegisterFile.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/SwitchPeripheral.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/TopLevelProcessor.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/branchAdder.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/immGen.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/instructionMemory.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" \
+"C:/Users/Noman Traders/Downloads/lab11/rtl/pcAdder.v" \
+"C:/Users/Noman Traders/Downloads/lab11/tb/TopLevelProcessor_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

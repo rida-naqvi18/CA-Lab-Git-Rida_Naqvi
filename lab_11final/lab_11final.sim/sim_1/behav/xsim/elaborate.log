@@ -1,0 +1,62 @@
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c491d50d87234d669269f0cc2d496082 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot TopLevelProcessor_tb_behav xil_defaultlib.TopLevelProcessor_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/TopLevelProcessor.v" Line 2. Module TopLevelProcessor(PROGRAM_FILE="program_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/ProgramCounter.v" Line 2. Module ProgramCounter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/pcAdder.v" Line 2. Module pcAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/branchAdder.v" Line 3. Module branchAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/instructionMemory.v" Line 2. Module instructionMemory(PROGRAM_FILE="program_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/MainControl.v" Line 3. Module MainControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/immGen.v" Line 6. Module immGen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/RegisterFile.v" Line 2. Module RegisterFile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/ALUControl.v" Line 3. Module ALUControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/ALU.v" Line 1. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/AddressDecoder.v" Line 5. Module AddressDecoder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/DataMemory.v" Line 2. Module DataMemory doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/LedPeripheral.v" Line 2. Module LedPeripheral doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/SwitchPeripheral.v" Line 2. Module SwitchPeripheral doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/TopLevelProcessor.v" Line 2. Module TopLevelProcessor(PROGRAM_FILE="program_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/ProgramCounter.v" Line 2. Module ProgramCounter doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/pcAdder.v" Line 2. Module pcAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/branchAdder.v" Line 3. Module branchAdder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/instructionMemory.v" Line 2. Module instructionMemory(PROGRAM_FILE="program_sim.mem") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/MainControl.v" Line 3. Module MainControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/immGen.v" Line 6. Module immGen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/RegisterFile.v" Line 2. Module RegisterFile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/ALUControl.v" Line 3. Module ALUControl doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/ALU.v" Line 1. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/AddressDecoder.v" Line 5. Module AddressDecoder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/DataMemory.v" Line 2. Module DataMemory doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/LedPeripheral.v" Line 2. Module LedPeripheral doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/SwitchPeripheral.v" Line 2. Module SwitchPeripheral doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Noman Traders/Downloads/lab11/rtl/mux2.v" Line 2. Module mux2 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.ProgramCounter
+Compiling module xil_defaultlib.pcAdder
+Compiling module xil_defaultlib.branchAdder
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.instructionMemory(PROGRAM_FILE="...
+Compiling module xil_defaultlib.MainControl
+Compiling module xil_defaultlib.immGen
+Compiling module xil_defaultlib.RegisterFile
+Compiling module xil_defaultlib.ALUControl
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.AddressDecoder
+Compiling module xil_defaultlib.DataMemory
+Compiling module xil_defaultlib.LedPeripheral
+Compiling module xil_defaultlib.SwitchPeripheral
+Compiling module xil_defaultlib.TopLevelProcessor(PROGRAM_FILE="...
+Compiling module xil_defaultlib.TopLevelProcessor_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot TopLevelProcessor_tb_behav
